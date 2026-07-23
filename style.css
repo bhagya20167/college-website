@@ -1,0 +1,83 @@
+body{
+    background-color:#f4f8fb;
+}
+header{
+    background-color: #003366;
+    color: rgb(152, 148, 148) ;
+    padding:2px;
+    text-align:center;
+    margin-bottom: 10px;
+}
+nav{
+    background-color:#dfebf7;
+    position:sticky;
+    top:0px;
+    padding:10px 0;
+    z-index: 1000;
+    width:100%;
+}
+nav ul{
+    list-style: none;
+    padding:0;
+    margin:0;
+}
+nav ul li{
+    display: inline;
+    color:white;
+    font-weight:bold;
+    margin:0 30px;
+    
+}
+#About{
+    border:2px solid rgb(219, 132, 132);
+    padding:10px;
+    margin:20px 0;
+}
+.Courses{
+    background-color: rgb(147, 227, 225);
+    Border:2px solid rgb(183, 149, 149);
+    padding:10px;
+    width:45%;
+    height:25%;
+    float:left;
+}
+#Departments{
+    background-color: rgb(159, 230, 229);
+    Border:2px solid rgb(183,149, 149);
+    padding: 10px;
+    width:45%;
+    height:22%;
+    float:right;
+}
+table{
+    width:100%;border:2px solid black;
+    border-collapse:collapse;
+}
+th,td{
+    border:2px solid black;
+    padding:10px;
+}
+th{
+    text-align:center
+}
+#Contact{
+    border: 2px solid rgb(183,149,149);
+    background-color: rgb(158, 234, 238);
+    padding:10px;
+    margin:20px 0;
+}
+footer{
+    background-color: rgb(236, 156, 43);
+    color:green;
+    height:auto;
+    text-align: center;
+}
+h1,h3{
+    font-family: 'Lucida Sans';
+    font-size: large;
+    font-size: medium;
+}
+main{
+    width:80%;
+    margin: 0 auto;
+}
